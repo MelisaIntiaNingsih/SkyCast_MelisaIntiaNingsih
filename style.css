@@ -1,0 +1,285 @@
+/* ==========================================
+   1. GLOBAL & TYPOGRAPHY SETTINGS
+   ========================================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* Seting Judul Bagian */
+.section-title {
+    position: relative;
+    padding-bottom: 12px;
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: #3b82f6;
+    border-radius: 2px;
+}
+
+/* ==========================================
+   2. LIGHT MODE (DEFAULT THEME)
+   ========================================== */
+body.light-mode {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+body.light-mode .navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+body.light-mode .navbar-brand, 
+body.light-mode .nav-link {
+    color: #334155 !important;
+}
+body.light-mode .nav-link.active {
+    color: #3b82f6 !important;
+    font-weight: 600;
+}
+body.light-mode .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
+body.light-mode .detail-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    color: #0f172a;
+}
+body.light-mode .detail-card small {
+    color: #64748b;
+}
+
+/* ==========================================
+   3. DARK MODE (STRICT CONTRAST FIXES)
+   ========================================== */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+/* Memaksa Class Text & Muted bawaan Bootstrap agar kontras di Mode Gelap */
+body.dark-mode .text-body {
+    color: #f8fafc !important;
+}
+body.dark-mode .text-muted {
+    color: #94a3b8 !important;
+}
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode h6,
+body.dark-mode .brand-text {
+    color: #f8fafc !important;
+}
+
+/* Memaksa Background Sekunder bawaan Bootstrap (bg-light-subtle) menjadi gelap */
+body.dark-mode .bg-light-subtle {
+    background-color: #1e293b !important;
+}
+
+/* Navigasi & Navbar di Mode Gelap */
+body.dark-mode .navbar {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155 !important;
+}
+body.dark-mode .navbar-brand {
+    color: #f8fafc !important;
+}
+body.dark-mode .nav-link {
+    color: #cbd5e1 !important;
+}
+body.dark-mode .nav-link.active {
+    color: #60a5fa !important;
+}
+
+/* Komponen Kartu di Mode Gelap */
+body.dark-mode .glass-card {
+    background: rgba(30, 41, 59, 0.8) !important;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(51, 65, 85, 0.9) !important;
+}
+body.dark-mode .detail-card {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border: 1px solid rgba(51, 65, 85, 0.8) !important;
+}
+body.dark-mode .detail-card small {
+    color: #94a3b8 !important;
+}
+
+/* Form Input & Input Group di Mode Gelap */
+body.dark-mode .form-control,
+body.dark-mode .form-select,
+body.dark-mode .input-group-text,
+body.dark-mode textarea {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border: 1px solid #334155 !important;
+}
+body.dark-mode .form-control::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #64748b !important;
+}
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Autocomplete Dropdown di Mode Gelap */
+body.dark-mode .list-group-item {
+    background-color: #1e293b !important;
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+}
+body.dark-mode .list-group-item:hover {
+    background-color: #334155 !important;
+    color: #ffffff !important;
+}
+
+/* Border & Garis Pembatas di Mode Gelap */
+body.dark-mode .border,
+body.dark-mode .border-top,
+body.dark-mode .border-bottom,
+body.dark-mode hr {
+    border-color: #334155 !important;
+}
+
+/* Baris Tabel Prakiraan 7 Hari */
+body.dark-mode .forecast-row {
+    border-color: #334155 !important;
+}
+
+/* Button Outline Secondary di Mode Gelap (misal Tombol Mode Gelap) */
+body.dark-mode .btn-outline-secondary {
+    color: #f8fafc !important;
+    border-color: #475569 !important;
+}
+body.dark-mode .btn-outline-secondary:hover {
+    background-color: #334155 !important;
+}
+
+/* ==========================================
+   4. DETAIL CARDS (WEATHER STATS)
+   ========================================== */
+.detail-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.detail-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+.detail-card i {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    display: block;
+}
+.detail-card small {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+/* Autocomplete Suggestion Container */
+.autocomplete-suggestions {
+    z-index: 1050;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* ==========================================
+   5. PREMIUM CONTACT US & FOOTER STYLES
+   ========================================== */
+.contact-icon-box {
+    width: 45px;
+    height: 45px;
+    background-color: rgba(59, 130, 246, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.btn-submit-contact {
+    transition: all 0.3s ease;
+}
+.btn-submit-contact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3) !important;
+}
+
+.custom-footer {
+    transition: background-color 0.3s ease;
+}
+body.light-mode .custom-footer {
+    background-color: #f8fafc;
+}
+body.dark-mode .custom-footer {
+    background-color: #0f172a;
+    border-color: #334155 !important;
+}
+
+.footer-desc {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Bulatan Sosmed */
+.social-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    background-color: rgba(0, 0, 0, 0.05);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+body.dark-mode .social-icon {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #94a3b8;
+}
+.social-icon:hover {
+    background-color: #3b82f6;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+}
+
+/* Link Navigasi Footer */
+.footer-links a {
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+.footer-links a:hover {
+    color: #3b82f6 !important;
+    padding-left: 5px;
+}
+body.dark-mode .footer-links a:hover {
+    color: #60a5fa !important;
+}
